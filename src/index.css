@@ -1,0 +1,237 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Market360 Premium Theme - Plant Inspired */
+    --background: 150 20% 97%;
+    --foreground: 156 40% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 156 40% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 156 40% 15%;
+
+    /* Primary - Soft Forest Green */
+    --primary: 151 50% 45%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 151 50% 38%;
+    --primary-light: 151 50% 55%;
+    
+    /* Secondary - Calm Sage */
+    --secondary: 150 20% 85%;
+    --secondary-foreground: 156 40% 20%;
+    --secondary-hover: 150 20% 75%;
+    --secondary-light: 150 20% 90%;
+
+    /* Accent - Fresh Mint */
+    --accent: 160 30% 70%;
+    --accent-foreground: 156 40% 20%;
+    --accent-light: 160 30% 80%;
+
+    --muted: 150 15% 94%;
+    --muted-foreground: 156 10% 50%;
+
+    --destructive: 0 70% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 150 15% 88%;
+    --input: 150 15% 90%;
+    --ring: 151 50% 45%;
+
+    --radius: 1.5rem;
+    
+    /* Extended palette */
+    --success: 151 91% 34%;
+    --warning: 38 92% 50%;
+    --info: 203 100% 40%;
+    --surface: 220 14% 98%;
+    --text-dark: 156 35% 10%;
+    --neutral-gray: 220 9% 46%;
+    
+    /* Premium Gradients - Subtle & Elegant */
+    --gradient-primary: linear-gradient(135deg, hsl(151 50% 45%) 0%, hsl(151 50% 55%) 100%);
+    --gradient-secondary: linear-gradient(135deg, hsl(150 20% 85%) 0%, hsl(150 20% 90%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(151 50% 45%) 0%, hsl(160 30% 70%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(150 20% 98%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(160 30% 70%) 0%, hsl(151 50% 55%) 100%);
+    
+    /* Soft Elevation Shadows */
+    --shadow-xs: 0 1px 2px hsl(156 40% 15% / 0.03);
+    --shadow-sm: 0 2px 6px hsl(156 40% 15% / 0.05);
+    --shadow-md: 0 4px 12px hsl(156 40% 15% / 0.06);
+    --shadow-lg: 0 8px 20px hsl(156 40% 15% / 0.08);
+    --shadow-xl: 0 12px 28px hsl(156 40% 15% / 0.10);
+    --shadow-2xl: 0 20px 40px hsl(156 40% 15% / 0.12);
+    --shadow-glow: 0 0 24px hsl(151 50% 45% / 0.2);
+    
+    /* Smooth Transitions */
+    --transition-fast: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-base: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-slow: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --radius: 1rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 156 35% 10%;  /* #0B2B22 */
+    --foreground: 0 0% 98%;
+
+    --card: 156 30% 12%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 156 30% 12%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 151 91% 34%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 151 91% 28%;
+
+    --secondary: 203 100% 40%;
+    --secondary-foreground: 0 0% 100%;
+    --secondary-hover: 203 100% 34%;
+
+    --accent: 168 88% 29%;
+    --accent-foreground: 0 0% 100%;
+
+    --muted: 156 25% 18%;
+    --muted-foreground: 220 9% 65%;
+
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 156 25% 18%;
+    --input: 156 25% 18%;
+    --ring: 151 91% 44%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  /* Gradient utilities */
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+  
+  .gradient-secondary {
+    background: var(--gradient-secondary);
+  }
+  
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+  
+  .gradient-accent {
+    background: var(--gradient-accent);
+  }
+  
+  /* Shadow utilities */
+  .shadow-soft {
+    box-shadow: var(--shadow-sm);
+  }
+  
+  .shadow-card {
+    box-shadow: var(--shadow-md);
+  }
+  
+  .shadow-elevated {
+    box-shadow: var(--shadow-lg);
+  }
+  
+  .shadow-floating {
+    box-shadow: var(--shadow-xl);
+  }
+  
+  /* Animation utilities */
+  .transition-fast {
+    transition: var(--transition-fast);
+  }
+  
+  .transition-base {
+    transition: var(--transition-base);
+  }
+  
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+  
+  /* Interactive states */
+  .hover-lift {
+    @apply transition-smooth;
+  }
+  
+  .hover-lift:hover {
+    @apply -translate-y-1 shadow-elevated;
+  }
+  
+  .hover-scale {
+    @apply transition-fast;
+  }
+  
+  .hover-scale:hover {
+    @apply scale-105;
+  }
+  
+  /* Card effects */
+  .card-premium {
+    @apply bg-card rounded-2xl shadow-card border border-border/50 transition-smooth;
+  }
+  
+  .card-premium:hover {
+    @apply shadow-elevated border-primary/20;
+  }
+  
+  /* Ripple effect */
+  .ripple {
+    @apply relative overflow-hidden;
+  }
+  
+  .ripple::after {
+    content: '';
+    @apply absolute inset-0 bg-white/20 scale-0 rounded-full transition-transform duration-500;
+  }
+  
+  .ripple:active::after {
+    @apply scale-100 transition-none;
+  }
+}
